@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+var/
+.env
+*.log
+**/.gradle/
+**/.kotlin/
+**/.cxx/
+**/build/
+**/local.properties
+*.apk
+*.aab
+*.jks
+*.keystore

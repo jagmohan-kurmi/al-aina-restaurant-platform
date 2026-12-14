@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Receipt preview · Al Aina</title>
+  <link rel="stylesheet" href="/assets/receipt.css">
+  <script src="/assets/receipt.js" defer></script>
+</head>
+<body>
+  <header class="receipt-toolbar">
+    <a class="toolbar-back" href="/ops">← Back to operations</a>
+    <div class="toolbar-controls">
+      <label for="paper-width">Paper width</label>
+      <select id="paper-width" aria-label="Receipt paper width">
+        <option value="58">58 mm</option>
+        <option value="80">80 mm</option>
+      </select>
+      <button id="print-receipt" type="button" disabled>Print receipt</button>
+    </div>
+    <p id="print-note" role="status">Loading the saved order…</p>
+  </header>
+  <main id="receipt-preview" class="receipt-preview" aria-live="polite">
+    <div class="receipt-loading">Loading verified order data…</div>
+  </main>
+</body>
+</html>

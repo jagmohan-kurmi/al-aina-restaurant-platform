@@ -1,0 +1,19 @@
+{
+  "name": "al-aina-restaurant-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local restaurant ordering and operations system for Al Aina Restaurant & Fastfood",
+  "engines": {
+    "node": ">=24.15"
+  },
+  "scripts": {
+    "start": "node apps/server/index.mjs",
+    "test": "node --test apps/server/test/*.test.mjs",
+    "menu:review": "node apps/web/server.mjs",
+    "menu:validate": "node scripts/validate-menu.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "pg": "^8.23.1"
+  }
+}

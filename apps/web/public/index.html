@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101210">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Al Aina">
+    <meta name="description" content="Browse the menu and place an order with Al Aina Restaurant & Fastfood when ordering is enabled.">
+    <title>Al Aina Restaurant &amp; Fastfood</title>
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/assets/app-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/app.css">
+    <script src="/assets/demo-content.js" defer></script>
+    <script src="/assets/app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement" id="announcement" role="status">Menu and ordering status loading…</div>
+    <header class="site-header">
+      <div class="header-inner shell">
+        <a class="wordmark" href="/" aria-label="Al Aina home"><span class="wordmark-ornament" aria-hidden="true">✳</span><span>AL AINA</span><small>RESTAURANT &amp; FASTFOOD</small></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#menu">Menu</a>
+          <a href="#about">The kitchen</a>
+          <a href="#reservations">Reserve</a>
+          <a href="#track">Track order</a>
+        </nav>
+        <button class="header-order" id="header-order" type="button" disabled>Order online</button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span><span class="sr-only">Open navigation</span></button>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#menu">Menu</a><a href="#about">The kitchen</a><a href="#reservations">Reserve a table</a><a href="#track">Track order</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-pattern" aria-hidden="true"></div>
+        <div class="shell hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-rule"></span>Mughlai · Biryani · Tandoor</p>
+            <h1 id="hero-title">A table of<br><em>Mughlai favourites.</em></h1>
+            <p class="hero-intro">Browse the Al Aina menu: fragrant biryani, flame-cooked tandoor, rich curries and Indian breads.</p>
+            <div class="hero-actions"><a class="button button-gold" href="#menu">Explore the menu <span aria-hidden="true">↘</span></a><button class="button button-quiet" id="hero-order" type="button" disabled>Order online</button></div>
+            <p class="hero-footnote" id="service-note">Availability is checked with the restaurant before an order is accepted.</p>
+          </div>
+          <div class="hero-crest" aria-hidden="true">
+            <div class="crest-arch"><div class="crest-inner"><span class="crest-star">✳</span><span class="crest-line"></span><span class="crest-word">AL<br>AINA</span><span class="crest-caption">MUGHLAI KITCHEN</span></div></div>
+            <span class="crest-side-label">ESTABLISHED · DETAILS TO BE CONFIRMED</span>
+          </div>
+          <div class="hero-index"><span>01</span><span class="hero-index-line"></span><span>THE MENU</span></div>
+        </div>
+      </section>
+
+      <section class="intro-strip" id="about" aria-labelledby="intro-title">
+        <div class="shell intro-grid">
+          <p class="section-kicker">From the kitchen</p>
+          <h2 id="intro-title">A good meal begins<br>with what you <em>crave.</em></h2>
+          <p class="intro-copy">Choose a classic curry, follow the aroma of biryani or gather around kebabs from the tandoor. Find your favourites in the menu below.</p>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="section-kicker">Prepared for your table</p><h2 id="menu-title">The <em>menu</em></h2></div>
+            <label class="menu-search"><span class="sr-only">Search menu</span><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Find a dish" autocomplete="off" disabled></label>
+          </div>
+          <div class="menu-categories" id="menu-categories" aria-label="Menu categories" role="group"></div>
+          <div class="demo-content-callout" id="demo-menu-notice" role="note" hidden><strong>DEMO MENU · NOT FOR SALE</strong><span>Dish names, descriptions and prices are invented samples for layout review. Checkout stays disabled.</span></div>
+          <div class="menu-results" id="menu-results" aria-live="polite" aria-busy="true"><div class="menu-loading"><span class="loader-mark" aria-hidden="true">✳</span><p>Preparing the menu…</p></div></div>
+          <p class="menu-footnote" id="menu-footnote">Names, prices and availability shown here are checked by the restaurant.</p>
+        </div>
+      </section>
+
+      <section class="closing-band" aria-labelledby="closing-title">
+        <div class="shell closing-inner"><span class="closing-mark" aria-hidden="true">✳</span><div><p class="section-kicker">Made for sharing</p><h2 id="closing-title">Pass the naan.<br><em>Keep the last bite.</em></h2></div><a class="text-link" href="#menu">Find your next favourite <span aria-hidden="true">→</span></a></div>
+      </section>
+
+      <section class="reservation-section" id="reservations" aria-labelledby="reservation-title">
+        <div class="shell reservation-grid">
+          <div><p class="section-kicker">Plan a visit</p><h2 id="reservation-title">Request a <em>table.</em></h2><p class="reservation-copy">Send your preferred date and party size. The restaurant will review your request and confirm availability with you.</p><p class="reservation-note">Submitting a request does not confirm a reservation. No service hours or table availability are shown until the team reviews it.</p></div>
+          <form id="reservation-form" class="reservation-form">
+            <div class="form-row"><label>Your name<input name="guestName" required maxlength="120" autocomplete="name"></label><label>Contact number<input name="guestPhone" required maxlength="40" inputmode="tel" autocomplete="tel"></label></div>
+            <div class="form-row"><label>Guests<input name="guestCount" type="number" min="1" max="50" step="1" value="2" required></label><label>Preferred date and time<input name="requestedAt" type="datetime-local" required></label></div>
+            <label>Note for the restaurant <span class="optional">Optional</span><textarea name="guestNote" rows="2" maxlength="500" placeholder="Anything the team should know?"></textarea></label>
+            <button class="button button-gold" type="submit">Send reservation request <span aria-hidden="true">→</span></button>
+            <p class="form-feedback" id="reservation-feedback" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="track-section" id="track" aria-labelledby="track-title">
+        <div class="shell track-inner">
+          <div><p class="section-kicker">Already ordered?</p><h2 id="track-title">Follow your <em>order.</em></h2><p class="track-copy">Use the private tracking link shown after checkout. Your tracking token stays on this device for this session.</p></div>
+          <div class="track-box"><button class="button button-outline" id="track-open" type="button">View this session’s order</button><form id="manual-track-form" class="manual-track-form"><label>Order reference<input name="orderCode" autocomplete="off" placeholder="AA-…" required></label><label>Private tracking token<input name="trackingToken" autocomplete="off" required></label><button class="button button-outline" type="submit">Find order</button></form><p id="track-feedback" class="form-feedback" role="status"></p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="shell footer-top"><a class="wordmark footer-wordmark" href="/" aria-label="Al Aina home"><span class="wordmark-ornament" aria-hidden="true">✳</span><span>AL AINA</span><small>RESTAURANT &amp; FASTFOOD</small></a><p>Mughlai, biryani, tandoor and Indian food.</p><a class="staff-link" href="/ops">Staff sign in</a></div><nav class="shell public-footer-links" aria-label="Restaurant information"><a href="/story">Our story</a><a href="/offers">Offers</a><a href="/gallery">Gallery</a><a href="/catering">Catering</a><a href="/contact">Contact</a><a href="/faq">FAQ</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund-policy">Refunds</a><a href="/delivery-policy">Delivery</a></nav><div class="shell footer-bottom"><span>© <span id="year"></span> Al Aina Restaurant &amp; Fastfood</span><span>Online service details are configured by the restaurant.</span></div></footer>
+
+    <div class="mobile-cart-bar" id="mobile-cart-bar" hidden><span id="mobile-cart-summary">0 items</span><button id="mobile-cart-open" type="button">Review order <span aria-hidden="true">→</span></button></div>
+
+    <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+      <div class="dialog-head"><div><p class="section-kicker">Your selections</p><h2 id="cart-title">Order <em>basket</em></h2></div><button class="icon-close" id="cart-close" type="button" aria-label="Close basket">×</button></div>
+      <div id="cart-lines" class="cart-lines"></div>
+      <div id="quote-summary" class="quote-summary" aria-live="polite"></div>
+      <form id="checkout-form" class="checkout-form" hidden>
+        <label>Order type<select id="order-type" name="orderType" required></select></label>
+        <div class="form-row"><label>Your name<input name="customerName" required maxlength="120" autocomplete="name"></label><label>Contact number<input name="customerPhone" required maxlength="40" inputmode="tel" autocomplete="tel"></label></div>
+        <div id="delivery-fields" class="delivery-fields" hidden><label>Delivery address<input name="deliveryAddress" maxlength="500" placeholder="House / building, street, area" autocomplete="street-address"></label><label>Delivery postal code<input name="postalCode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="Six-digit PIN code" autocomplete="postal-code"></label></div>
+        <label>Note for the restaurant <span class="optional">Optional</span><textarea name="customerNote" rows="2" maxlength="500" placeholder="Anything the team should know?"></textarea></label>
+        <p class="payment-note" id="payment-note">Payment is collected at the counter. Online payment is not enabled.</p>
+        <button class="button button-gold checkout-submit" type="submit">Place order <span aria-hidden="true">→</span></button>
+        <p class="form-feedback" id="checkout-feedback" role="alert"></p>
+      </form>
+      <p class="cart-closed-note" id="cart-closed-note" hidden>Online ordering is currently closed. You can still browse the menu.</p>
+    </dialog>
+
+    <dialog class="confirm-dialog" id="confirm-dialog" aria-labelledby="confirm-title">
+      <button class="icon-close confirm-close" id="confirm-close" type="button" aria-label="Close order confirmation">×</button>
+      <span class="confirm-star" aria-hidden="true">✳</span><p class="section-kicker">Order received</p><h2 id="confirm-title">We have your <em>order.</em></h2>
+      <p class="confirm-copy" id="confirm-copy"></p><div class="confirm-total" id="confirm-total"></div>
+      <div class="tracking-secret" id="tracking-secret"></div>
+      <button class="button button-gold" id="confirm-track" type="button">Track this order <span aria-hidden="true">→</span></button>
+    </dialog>
+
+    <dialog class="tracking-dialog" id="tracking-dialog" aria-labelledby="tracking-dialog-title">
+      <div class="dialog-head"><div><p class="section-kicker">Private order status</p><h2 id="tracking-dialog-title">Order <em>progress</em></h2></div><button class="icon-close" id="tracking-close" type="button" aria-label="Close order status">×</button></div>
+      <div id="tracking-content" aria-live="polite"></div>
+      <button class="button button-outline" id="cancel-order" type="button" hidden>Cancel pending order</button>
+      <form class="order-feedback-form" id="order-feedback-form" hidden>
+        <div><p class="section-kicker">Tell us about your visit</p><h3>How was the order?</h3></div>
+        <label>Your rating<select name="rating" required><option value="" selected disabled>Choose 1–5</option><option value="5">5 · Excellent</option><option value="4">4 · Very good</option><option value="3">3 · Good</option><option value="2">2 · Could be better</option><option value="1">1 · Poor</option></select></label>
+        <label>Note <span class="optional">Optional</span><textarea name="comment" rows="3" maxlength="1000" placeholder="Share a private note with the restaurant"></textarea></label>
+        <button class="button button-gold" type="submit">Send feedback</button>
+      </form>
+      <p class="form-feedback" id="tracking-feedback" role="status"></p>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

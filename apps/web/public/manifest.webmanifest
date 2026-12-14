@@ -1,0 +1,19 @@
+{
+  "name": "Al Aina Restaurant & Fastfood",
+  "short_name": "Al Aina",
+  "description": "Al Aina public menu and online ordering when service is enabled.",
+  "lang": "en-IN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101210",
+  "theme_color": "#101210",
+  "icons": [
+    {
+      "src": "/assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Place owner-approved restaurant photographs in this directory using a short filename and a supported image extension (AVIF, GIF, JPEG, PNG, SVG or WebP). Reference them in the page editor as `/assets/gallery/filename.jpg` and confirm the usage rights. No sample or generated restaurant photographs are supplied.

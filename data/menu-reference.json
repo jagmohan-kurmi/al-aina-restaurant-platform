@@ -1,0 +1,73 @@
+{
+  "recordType": "unverified-menu-transcription",
+  "source": "User-provided project brief; original menu image/PDF was not present in the attachment directory.",
+  "currency": "INR",
+  "pricesAreRupeesAsPrintedInBrief": true,
+  "skuStatus": "provisional-internal-identifiers",
+  "publicationApproved": false,
+  "notes": [
+    "All dish and category names and listed prices require comparison with the original printed menu.",
+    "Where two prices are present, their portion labels are unknown. Do not label them Half or Full.",
+    "Hindi names are null because the source images were not supplied; do not translate or infer them.",
+    "The item named 'Egg (Exact dish to confirm)' is unresolved and must not be published under that name.",
+    "Dietary classification, tax, allergens, descriptions, recipes, add-ons, schedules and channel prices are unverified."
+  ],
+  "categories": [
+    { "id": "cat-01", "sku": "AL-M001", "englishName": "ZAIQA-E-MURGH", "hindiName": null, "items": [
+      { "sku": "AL-M001-01", "englishName": "Chicken Tikka", "hindiName": null, "listedPricesINR": [140, 240], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M001-02", "englishName": "Chicken Malai Tikka", "hindiName": null, "listedPricesINR": [160, 300], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M001-03", "englishName": "Chicken Shami Kebab (4 Pcs)", "hindiName": null, "listedPricesINR": [80], "pieceCount": 4, "requiresClarification": false },
+      { "sku": "AL-M001-04", "englishName": "Chicken Kandi Kebab", "hindiName": null, "listedPricesINR": [60], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M001-05", "englishName": "Chicken Seekh Kebab", "hindiName": null, "listedPricesINR": [150], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M001-06", "englishName": "Chicken Tandoori", "hindiName": null, "listedPricesINR": [220, 420], "pieceCount": null, "requiresClarification": false }
+    ]},
+    { "id": "cat-02", "sku": "AL-M002", "englishName": "MURGH-E-DASTARKHWAN", "hindiName": null, "items": [
+      { "sku": "AL-M002-01", "englishName": "Chicken Curry", "hindiName": null, "listedPricesINR": [130, 250], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M002-02", "englishName": "Chicken Korma", "hindiName": null, "listedPricesINR": [150, 280], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M002-03", "englishName": "Butter Chicken", "hindiName": null, "listedPricesINR": [220, 420], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M002-04", "englishName": "Chicken Kadahi", "hindiName": null, "listedPricesINR": [180, 350], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M002-05", "englishName": "Chicken Takatak", "hindiName": null, "listedPricesINR": [220, 420], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M002-06", "englishName": "Chicken Punjabi", "hindiName": null, "listedPricesINR": [180, 340], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M002-07", "englishName": "Chicken Mughlai", "hindiName": null, "listedPricesINR": [200, 380], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M002-08", "englishName": "Chicken Hyderabadi", "hindiName": null, "listedPricesINR": [200, 380], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M002-09", "englishName": "Murgh Musallam", "hindiName": null, "listedPricesINR": [320, 600], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M002-10", "englishName": "Chicken Kolhapuri", "hindiName": null, "listedPricesINR": [220, 420], "pieceCount": null, "requiresClarification": false }
+    ]},
+    { "id": "cat-03", "sku": "AL-M003", "englishName": "MACHHLI-E-KHAAS", "hindiName": null, "items": [
+      { "sku": "AL-M003-01", "englishName": "Fish Curry", "hindiName": null, "listedPricesINR": [180, 340], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M003-02", "englishName": "Fish Masala", "hindiName": null, "listedPricesINR": [190, 360], "pieceCount": null, "requiresClarification": false }
+    ]},
+    { "id": "cat-04", "sku": "AL-M004", "englishName": "EGG SPECIALS", "hindiName": null, "items": [
+      { "sku": "AL-M004-01", "englishName": "Egg Curry", "hindiName": null, "listedPricesINR": [90, 150], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M004-02", "englishName": "Egg (Exact dish to confirm)", "hindiName": null, "listedPricesINR": [110, 180], "pieceCount": null, "requiresClarification": true }
+    ]},
+    { "id": "cat-05", "sku": "AL-M005", "englishName": "SULTAN-E-GOSHT", "hindiName": null, "items": [
+      { "sku": "AL-M005-01", "englishName": "Mutton Korma", "hindiName": null, "listedPricesINR": [220, 400], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M005-02", "englishName": "Mutton Nihari", "hindiName": null, "listedPricesINR": [270, 520], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M005-03", "englishName": "Mutton Stew", "hindiName": null, "listedPricesINR": [240, 460], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M005-04", "englishName": "Mutton Keema Kaleji", "hindiName": null, "listedPricesINR": [240, 460], "pieceCount": null, "requiresClarification": false }
+    ]},
+    { "id": "cat-06", "sku": "AL-M006", "englishName": "DARBAR-E-BIRYANI", "hindiName": null, "items": [
+      { "sku": "AL-M006-01", "englishName": "Chicken Biryani", "hindiName": null, "listedPricesINR": [80, 150], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M006-02", "englishName": "Chicken Dum Biryani", "hindiName": null, "listedPricesINR": [100, 180], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M006-03", "englishName": "Chicken Fry Biryani", "hindiName": null, "listedPricesINR": [120, 200], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M006-04", "englishName": "Chicken Tikka Biryani", "hindiName": null, "listedPricesINR": [130, 240], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M006-05", "englishName": "Mutton Biryani", "hindiName": null, "listedPricesINR": [160, 200], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M006-06", "englishName": "Egg Dum Biryani", "hindiName": null, "listedPricesINR": [90, 160], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M006-07", "englishName": "Veg Biryani", "hindiName": null, "listedPricesINR": [90, 160], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M006-08", "englishName": "Chicken Fried Rice", "hindiName": null, "listedPricesINR": [140], "pieceCount": null, "requiresClarification": false }
+    ]},
+    { "id": "cat-07", "sku": "AL-M007", "englishName": "INDIAN BREADS", "hindiName": null, "items": [
+      { "sku": "AL-M007-01", "englishName": "Rumali Roti", "hindiName": null, "listedPricesINR": [10], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M007-02", "englishName": "Tandoori Roti", "hindiName": null, "listedPricesINR": [12], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M007-03", "englishName": "Tandoori Butter Roti", "hindiName": null, "listedPricesINR": [15], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M007-04", "englishName": "Tandoori Naan", "hindiName": null, "listedPricesINR": [35], "pieceCount": null, "requiresClarification": false },
+      { "sku": "AL-M007-05", "englishName": "Tandoori Butter Naan", "hindiName": null, "listedPricesINR": [40], "pieceCount": null, "requiresClarification": false }
+    ]}
+  ],
+  "summary": {
+    "categoryCount": 7,
+    "itemCount": 37,
+    "fullyVerifiedCount": 0
+  }
+}
